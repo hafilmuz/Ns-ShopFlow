@@ -15,12 +15,12 @@
 /* ---------- 1. CONFIG — EDIT HERE ---------- */
 const CONFIG = {
   ownerName: "Mohammed Muzammil",
-  phoneDisplay: "+91 81118 58488",
-  phoneDial: "+918111858488",
-  email: "mhdmuz313@gmail.com",
+  phoneDisplay: "+919495597450",
+  phoneDial: "+919495597450",
+  email: "nsonlinepkd@gmail.com",
 
   // WhatsApp number: country code + number, digits only (91 = India)
-  whatsappNumber: "918111858488",
+  whatsappNumber: "919495597450",
 
   /* ===== PRICING — EDIT HERE =====
      Option 1 (monthly):        setup + monthly, every month.
